@@ -1,0 +1,5 @@
+Fecha: 20/11/2026
+Comando: flutter test
+Resultado: All tests passed!
+Total: 16 pruebas automatizadas aprobadas.
+Cobertura: validadores, modelo Firestore, formulario/login, creación y validación negativa de tareas, edición, completar/eliminar y callback de cierre de sesión/alta.

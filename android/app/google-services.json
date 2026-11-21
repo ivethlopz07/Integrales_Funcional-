@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "13991998579",
+    "project_id": "tareasuni-a7756",
+    "storage_bucket": "tareasuni-a7756.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:13991998579:android:a318df084c755a869c2606",
+        "android_client_info": {
+          "package_name": "com.example.tareasuni"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA33Dh4F6lktsQwWKBmp2rL4NRsoKzagvk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

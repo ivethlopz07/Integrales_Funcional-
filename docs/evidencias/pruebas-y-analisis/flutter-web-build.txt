@@ -1,0 +1,7 @@
+Fecha: 20/11/2026
+Comando: flutter build web --release
+Resultado: EXIT_CODE=0
+Salida relevante:
+Wasm dry run succeeded.
+Compiling lib\main.dart for the Web... 99.8s
+Built build\web
